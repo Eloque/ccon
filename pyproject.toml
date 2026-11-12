@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ccon"
+version = "0.1.0"
+description = "CCon, the Claude Console Conductor: a terminal dashboard for all your running Claude Code agents"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+classifiers = [
+    "Environment :: Console :: Curses",
+    "Operating System :: POSIX :: Linux",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+
+[project.scripts]
+ccon = "ccon:main"
+
+[tool.setuptools]
+py-modules = ["ccon"]
